@@ -25,7 +25,8 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-    
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
     <style>
         :root {
             --primary-color: #2596be;
@@ -1208,73 +1209,168 @@
     </section>
 
     <!-- Portfolio Section -->
-    <section id="portfolio">
-        <div class="container">
-            <div class="section-title" data-aos="fade-up">
-                <h2 data-text="Portfolio">My Portfolio</h2>
-                <p>Explore my recent projects and creative work</p>
-            </div>
-            
-            <div class="portfolio-filter" data-aos="fade-up">
-                <button class="filter-btn active" data-filter="all">All Projects</button>
-                <button class="filter-btn" data-filter="web">Web Design</button>
-                <button class="filter-btn" data-filter="app">Web Apps</button>
-                <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
-            </div>
-            
-            <div class="row">
-                <div class="col-lg-4 col-md-6 portfolio-item" data-category="web" data-aos="zoom-in">
-                    <img src="" alt="Project 1">
-                    <div class="portfolio-overlay">
-                        <h4>Corporate Website</h4>
-                        <p>Modern business website with elegant design and smooth animations</p>
-                        <a href="https://spsiamahmed.github.io/banglaict-spsiamahmed" class="btn-view">View Project <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 portfolio-item" data-category="app" data-aos="zoom-in" data-aos-delay="100">
-                    <img src="" alt="Project 2">
-                    <div class="portfolio-overlay">
-                        <h4>Task Manager App</h4>
-                        <p>Full-stack productivity application with real-time updates</p>
-                        <a href="#" class="btn-view">View Project <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 portfolio-item" data-category="ecommerce" data-aos="zoom-in" data-aos-delay="200">
-                    <img src="" alt="Project 3">
-                    <div class="portfolio-overlay">
-                        <h4>E-commerce Platform</h4>
-                        <p>Complete online shopping solution with payment integration</p>
-                        <a href="#" class="btn-view">View Project <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 portfolio-item" data-category="web" data-aos="zoom-in">
-                    <img src="https://via.placeholder.com/400x300/2596be/ffffff?text=Portfolio+Site" alt="Project 4">
-                    <div class="portfolio-overlay">
-                        <h4>Creative Portfolio</h4>
-                        <p>Stunning portfolio website for creative professionals</p>
-                        <a href="#" class="btn-view">View Project <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 portfolio-item" data-category="app" data-aos="zoom-in" data-aos-delay="100">
-                    <img src="https://via.placeholder.com/400x300/2596be/ffffff?text=Social+Dashboard" alt="Project 5">
-                    <div class="portfolio-overlay">
-                        <h4>Social Media Dashboard</h4>
-                        <p>Analytics platform with data visualization and insights</p>
-                        <a href="#" class="btn-view">View Project <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 portfolio-item" data-category="web" data-aos="zoom-in" data-aos-delay="200">
-                    <img src="https://via.placeholder.com/400x300/2596be/ffffff?text=Restaurant+Site" alt="Project 6">
-                    <div class="portfolio-overlay">
-                        <h4>Restaurant Website</h4>
-                        <p>Elegant dining experience with online reservation system</p>
-                        <a href="#" class="btn-view">View Project <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-            </div>
+<section id="portfolio" class="py-20 bg-slate-50">
+    <div class="container mx-auto px-4">
+        <div class="text-center mb-12" data-aos="fade-up">
+            <h2 class="text-3xl md:text-5xl font-black text-slate-800 mb-4">My Portfolio</h2>
+            <p class="text-slate-500 max-w-2xl mx-auto font-medium">Explore my recent projects, web tools, and professional digital solutions.</p>
         </div>
-    </section>
+        
+        <div class="flex flex-wrap justify-center gap-3 mb-12" data-aos="fade-up">
+            <button class="filter-btn active bg-blue-600 text-white px-6 py-2.5 rounded-full font-bold shadow-lg" data-filter="all">All Projects</button>
+            <button class="filter-btn bg-white text-slate-600 px-6 py-2.5 rounded-full font-bold shadow-sm hover:bg-blue-50 transition" data-filter="tool">Web Tools</button>
+            <button class="filter-btn bg-white text-slate-600 px-6 py-2.5 rounded-full font-bold shadow-sm hover:bg-blue-50 transition" data-filter="islamic">Islamic</button>
+            <button class="filter-btn bg-white text-slate-600 px-6 py-2.5 rounded-full font-bold shadow-sm hover:bg-blue-50 transition" data-filter="agency">Agency</button>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <div class="portfolio-item group glass-card rounded-[35px] overflow-hidden flex flex-col h-full shadow-sm hover:shadow-2xl transition-all duration-500" data-category="islamic" data-aos="zoom-in">
+                <div class="relative h-56 overflow-hidden">
+                    <img src="https://via.placeholder.com/600x400/1e3a8a/ffffff?text=Ramadan+Calendar" alt="Ramadan Calendar" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute top-4 right-4 bg-black/40 backdrop-blur-md text-white text-[10px] font-bold px-3 py-1 rounded-full">LIVE BETA</div>
+                </div>
+                <div class="p-8 flex-grow">
+                    <span class="text-[10px] font-black uppercase tracking-widest text-blue-600 bg-blue-50 px-3 py-1 rounded-full">Islamic App</span>
+                    <h4 class="text-xl font-extrabold mt-4 mb-2 text-slate-800">রমজান ক্যালেন্ডার ২০২৬</h4>
+                    <p class="text-slate-500 text-sm leading-relaxed">সেহরি ও ইফতারের সঠিক সময়সূচী এবং লাইভ কাউন্টডাউন সহ একটি আধুনিক ক্যালেন্ডার অ্যাপ।</p>
+                </div>
+                <div class="px-8 pb-8">
+                    <a href="https://spsiamahmed.github.io/ramadan-calander-spsiamahmed/" target="_blank" class="block w-full text-center py-4 bg-blue-600 text-white rounded-2xl font-bold hover:bg-blue-700 transition shadow-lg shadow-blue-100">
+                        View Project <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
 
+            <div class="portfolio-item group glass-card rounded-[35px] overflow-hidden flex flex-col h-full shadow-sm hover:shadow-2xl transition-all duration-500" data-category="tool" data-aos="zoom-in" data-aos-delay="100">
+                <div class="relative h-56 overflow-hidden">
+                    <img src="https://via.placeholder.com/600x400/ef4444/ffffff?text=Magnific+AI" alt="Magnific AI" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-8 flex-grow">
+                    <span class="text-[10px] font-black uppercase tracking-widest text-red-600 bg-red-50 px-3 py-1 rounded-full">Web Tool</span>
+                    <h4 class="text-xl font-extrabold mt-4 mb-2 text-slate-800">Magnific.ai PDF</h4>
+                    <p class="text-slate-500 text-sm leading-relaxed">প্রাইভেসি ফার্স্ট ইমেজ-টু-পিডিএফ কনভার্টার। ব্রাউজারে কাজ করে, কোনো ডেটা আপলোড হয় না।</p>
+                </div>
+                <div class="px-8 pb-8">
+                    <a href="https://spsiamahmed.github.io/magnific" target="_blank" class="block w-full text-center py-4 bg-slate-800 text-white rounded-2xl font-bold hover:bg-black transition shadow-lg">
+                        View Project <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="portfolio-item group glass-card rounded-[35px] overflow-hidden flex flex-col h-full shadow-sm hover:shadow-2xl transition-all duration-500" data-category="agency" data-aos="zoom-in" data-aos-delay="200">
+                <div class="relative h-56 overflow-hidden">
+                    <img src="https://via.placeholder.com/600x400/1e293b/ffffff?text=NLITH+Agency" alt="NLITH Agency" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-8 flex-grow">
+                    <span class="text-[10px] font-black uppercase tracking-widest text-slate-600 bg-slate-100 px-3 py-1 rounded-full">Digital Agency</span>
+                    <h4 class="text-xl font-extrabold mt-4 mb-2 text-slate-800">NLITH Digital Agency</h4>
+                    <p class="text-slate-500 text-sm leading-relaxed">ব্র্যান্ডিং, এসইও এবং প্রিমিয়াম ওয়েবসাইট তৈরির জন্য আমাদের অফিশিয়াল এজেন্সি সাইট।</p>
+                </div>
+                <div class="px-8 pb-8">
+                    <a href="https://spsiamahmed.github.io/nlithagency/" target="_blank" class="block w-full text-center py-4 bg-blue-600 text-white rounded-2xl font-bold hover:bg-blue-700 transition shadow-lg shadow-blue-100">
+                        View Project <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="portfolio-item group glass-card rounded-[35px] overflow-hidden flex flex-col h-full shadow-sm hover:shadow-2xl transition-all duration-500" data-category="tool" data-aos="zoom-in">
+                <div class="relative h-56 overflow-hidden">
+                    <img src="https://via.placeholder.com/600x400/0ea5e9/ffffff?text=Arctic+PDF" alt="Arctic PDF" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-8 flex-grow">
+                    <span class="text-[10px] font-black uppercase tracking-widest text-sky-600 bg-sky-50 px-3 py-1 rounded-full">Utility Tool</span>
+                    <h4 class="text-xl font-extrabold mt-4 mb-2 text-slate-800">Arctic PDF Pro</h4>
+                    <p class="text-slate-500 text-sm leading-relaxed">অফলাইন পিডিএফ কম্প্রেসর এবং এডিটর টুল যা অত্যন্ত দ্রুত এবং নিরাপদ।</p>
+                </div>
+                <div class="px-8 pb-8">
+                    <a href="https://spsiamahmed.github.io/arctic-pdf/" target="_blank" class="block w-full text-center py-4 bg-sky-600 text-white rounded-2xl font-bold hover:bg-sky-700 transition shadow-lg shadow-sky-100">
+                        View Project <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="portfolio-item group glass-card rounded-[35px] overflow-hidden flex flex-col h-full shadow-sm hover:shadow-2xl transition-all duration-500" data-category="tool" data-aos="zoom-in" data-aos-delay="100">
+                <div class="relative h-56 overflow-hidden">
+                    <img src="https://via.placeholder.com/600x400/7c3aed/ffffff?text=Smart+SPTODO" alt="Smart SPTODO" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-8 flex-grow">
+                    <span class="text-[10px] font-black uppercase tracking-widest text-purple-600 bg-purple-50 px-3 py-1 rounded-full">Productivity</span>
+                    <h4 class="text-xl font-extrabold mt-4 mb-2 text-slate-800">Smart SPTODO</h4>
+                    <p class="text-slate-500 text-sm leading-relaxed">টাস্ক ম্যানেজমেন্ট এবং ডেইলি প্রগ্রেস ট্র্যাকিং ড্যাশবোর্ড। ইউজার ফ্রেন্ডলি ইন্টারফেস।</p>
+                </div>
+                <div class="px-8 pb-8">
+                    <a href="https://spsiamahmed.github.io/todo-spsiamahmed/" target="_blank" class="block w-full text-center py-4 bg-purple-600 text-white rounded-2xl font-bold hover:bg-purple-700 transition shadow-lg shadow-purple-100">
+                        View Project <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="portfolio-item group glass-card rounded-[35px] overflow-hidden flex flex-col h-full shadow-sm hover:shadow-2xl transition-all duration-500" data-category="web" data-aos="zoom-in" data-aos-delay="200">
+                <div class="relative h-56 overflow-hidden">
+                    <img src="https://via.placeholder.com/600x400/059669/ffffff?text=Education+Portal" alt="Education Portal" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-8 flex-grow">
+                    <span class="text-[10px] font-black uppercase tracking-widest text-emerald-600 bg-emerald-50 px-3 py-1 rounded-full">Education</span>
+                    <h4 class="text-xl font-extrabold mt-4 mb-2 text-slate-800">কটিয়াদী সরকারি স্কুল</h4>
+                    <p class="text-slate-500 text-sm leading-relaxed">স্কুলের তথ্য, রেজাল্ট এবং একাডেমিক গ্যালারি সংবলিত একটি শিক্ষা প্রতিষ্ঠান পোর্টাল।</p>
+                </div>
+                <div class="px-8 pb-8">
+                    <a href="https://spsiamahmed.github.io/katiadi-government-school" target="_blank" class="block w-full text-center py-4 bg-emerald-600 text-white rounded-2xl font-bold hover:bg-emerald-700 transition shadow-lg shadow-emerald-100">
+                        View Project <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<style>
+    /* Premium Glass Card Style */
+    .glass-card {
+        background: rgba(255, 255, 255, 0.8);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.6);
+    }
+    
+    /* Filtering Logic */
+    .portfolio-item {
+        display: block;
+        transition: transform 0.4s ease, opacity 0.4s ease;
+    }
+    
+    .portfolio-item.hidden {
+        display: none;
+        opacity: 0;
+    }
+</style>
+
+<script>
+    // Simple Filtering Script
+    document.querySelectorAll('.filter-btn').forEach(button => {
+        button.addEventListener('click', () => {
+            // Update Active Button
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.remove('active', 'bg-blue-600', 'text-white');
+                btn.classList.add('bg-white', 'text-slate-600');
+            });
+            button.classList.add('active', 'bg-blue-600', 'text-white');
+            button.classList.remove('bg-white', 'text-slate-600');
+
+            const filter = button.getAttribute('data-filter');
+            const items = document.querySelectorAll('.portfolio-item');
+
+            items.forEach(item => {
+                if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                    item.classList.remove('hidden');
+                } else {
+                    item.classList.add('hidden');
+                }
+            });
+        });
+    });
+</script>
     <!-- Testimonials Section -->
     <section id="testimonials">
         <div class="container">
